@@ -1,0 +1,1014 @@
+{
+  "model": "dandelin/vilt-b32-finetuned-vqa",
+  "dataset": "merve/vqav2-small:validation",
+  "n_calibration": 32,
+  "n_eval": 180,
+  "keep_fp16_frac": 0.15,
+  "protected_layers": [
+    "vilt.encoder.layer.7.output.dense",
+    "vilt.encoder.layer.6.output.dense",
+    "vilt.encoder.layer.8.output.dense",
+    "vilt.encoder.layer.9.output.dense",
+    "vilt.encoder.layer.2.output.dense",
+    "vilt.encoder.layer.0.output.dense",
+    "vilt.encoder.layer.11.output.dense",
+    "vilt.encoder.layer.1.output.dense",
+    "vilt.encoder.layer.8.intermediate.dense",
+    "vilt.encoder.layer.0.attention.output.dense",
+    "vilt.encoder.layer.1.intermediate.dense"
+  ],
+  "layer_profiles": [
+    {
+      "name": "vilt.encoder.layer.7.output.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 15.095,
+      "sqnr_perchannel_db": 37.104,
+      "act_kurtosis": 500.0,
+      "weight_outlier_ratio": 77.392,
+      "composite_sensitivity": 2.5519
+    },
+    {
+      "name": "vilt.encoder.layer.6.output.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 16.085,
+      "sqnr_perchannel_db": 37.679,
+      "act_kurtosis": 500.0,
+      "weight_outlier_ratio": 69.082,
+      "composite_sensitivity": 2.4488
+    },
+    {
+      "name": "vilt.encoder.layer.8.output.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 18.328,
+      "sqnr_perchannel_db": 38.22,
+      "act_kurtosis": 500.0,
+      "weight_outlier_ratio": 53.324,
+      "composite_sensitivity": 2.2152
+    },
+    {
+      "name": "vilt.encoder.layer.9.output.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 21.004,
+      "sqnr_perchannel_db": 38.593,
+      "act_kurtosis": 500.0,
+      "weight_outlier_ratio": 39.193,
+      "composite_sensitivity": 1.9373
+    },
+    {
+      "name": "vilt.encoder.layer.2.output.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 16.291,
+      "sqnr_perchannel_db": 37.562,
+      "act_kurtosis": 37.185,
+      "weight_outlier_ratio": 67.451,
+      "composite_sensitivity": 1.9032
+    },
+    {
+      "name": "vilt.encoder.layer.0.output.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 18.175,
+      "sqnr_perchannel_db": 36.918,
+      "act_kurtosis": 94.843,
+      "weight_outlier_ratio": 54.294,
+      "composite_sensitivity": 1.8945
+    },
+    {
+      "name": "vilt.encoder.layer.11.output.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 19.496,
+      "sqnr_perchannel_db": 38.581,
+      "act_kurtosis": 153.38,
+      "weight_outlier_ratio": 46.62,
+      "composite_sensitivity": 1.8541
+    },
+    {
+      "name": "vilt.encoder.layer.1.output.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 16.781,
+      "sqnr_perchannel_db": 37.01,
+      "act_kurtosis": 35.504,
+      "weight_outlier_ratio": 63.739,
+      "composite_sensitivity": 1.8429
+    },
+    {
+      "name": "vilt.encoder.layer.8.intermediate.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 18.831,
+      "sqnr_perchannel_db": 41.671,
+      "act_kurtosis": 2.324,
+      "weight_outlier_ratio": 50.331,
+      "composite_sensitivity": 1.1417
+    },
+    {
+      "name": "vilt.encoder.layer.0.attention.output.dense",
+      "params": 589824,
+      "sqnr_pertensor_db": 22.077,
+      "sqnr_perchannel_db": 39.117,
+      "act_kurtosis": 14.339,
+      "weight_outlier_ratio": 34.621,
+      "composite_sensitivity": 1.1161
+    },
+    {
+      "name": "vilt.encoder.layer.1.intermediate.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 27.622,
+      "sqnr_perchannel_db": 39.749,
+      "act_kurtosis": 113.302,
+      "weight_outlier_ratio": 18.292,
+      "composite_sensitivity": 0.9533
+    },
+    {
+      "name": "vilt.encoder.layer.10.output.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 29.159,
+      "sqnr_perchannel_db": 39.786,
+      "act_kurtosis": 142.906,
+      "weight_outlier_ratio": 15.33,
+      "composite_sensitivity": 0.8429
+    },
+    {
+      "name": "vilt.encoder.layer.4.output.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 27.092,
+      "sqnr_perchannel_db": 39.497,
+      "act_kurtosis": 44.847,
+      "weight_outlier_ratio": 19.442,
+      "composite_sensitivity": 0.8216
+    },
+    {
+      "name": "classifier.3",
+      "params": 4806144,
+      "sqnr_pertensor_db": 27.181,
+      "sqnr_perchannel_db": 32.1,
+      "act_kurtosis": 41.195,
+      "weight_outlier_ratio": 19.604,
+      "composite_sensitivity": 0.802
+    },
+    {
+      "name": "vilt.encoder.layer.7.intermediate.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 23.153,
+      "sqnr_perchannel_db": 42.008,
+      "act_kurtosis": 4.432,
+      "weight_outlier_ratio": 30.601,
+      "composite_sensitivity": 0.7935
+    },
+    {
+      "name": "vilt.encoder.layer.9.intermediate.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 22.54,
+      "sqnr_perchannel_db": 42.024,
+      "act_kurtosis": 1.812,
+      "weight_outlier_ratio": 32.841,
+      "composite_sensitivity": 0.7229
+    },
+    {
+      "name": "vilt.encoder.layer.5.output.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 29.859,
+      "sqnr_perchannel_db": 39.178,
+      "act_kurtosis": 51.412,
+      "weight_outlier_ratio": 14.145,
+      "composite_sensitivity": 0.5658
+    },
+    {
+      "name": "vilt.encoder.layer.0.intermediate.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 26.705,
+      "sqnr_perchannel_db": 39.284,
+      "act_kurtosis": 9.306,
+      "weight_outlier_ratio": 20.426,
+      "composite_sensitivity": 0.5592
+    },
+    {
+      "name": "vilt.encoder.layer.3.output.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 30.616,
+      "sqnr_perchannel_db": 39.761,
+      "act_kurtosis": 38.809,
+      "weight_outlier_ratio": 12.964,
+      "composite_sensitivity": 0.4327
+    },
+    {
+      "name": "vilt.encoder.layer.11.attention.output.dense",
+      "params": 589824,
+      "sqnr_pertensor_db": 26.613,
+      "sqnr_perchannel_db": 41.904,
+      "act_kurtosis": 4.001,
+      "weight_outlier_ratio": 20.544,
+      "composite_sensitivity": 0.4197
+    },
+    {
+      "name": "vilt.encoder.layer.2.intermediate.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 32.666,
+      "sqnr_perchannel_db": 41.17,
+      "act_kurtosis": 74.168,
+      "weight_outlier_ratio": 10.243,
+      "composite_sensitivity": 0.3543
+    },
+    {
+      "name": "vilt.pooler.dense",
+      "params": 589824,
+      "sqnr_pertensor_db": 36.717,
+      "sqnr_perchannel_db": 42.197,
+      "act_kurtosis": 500.0,
+      "weight_outlier_ratio": 6.424,
+      "composite_sensitivity": 0.3349
+    },
+    {
+      "name": "vilt.encoder.layer.0.attention.attention.query",
+      "params": 589824,
+      "sqnr_pertensor_db": 28.629,
+      "sqnr_perchannel_db": 38.86,
+      "act_kurtosis": 7.419,
+      "weight_outlier_ratio": 16.292,
+      "composite_sensitivity": 0.319
+    },
+    {
+      "name": "vilt.encoder.layer.3.intermediate.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 31.983,
+      "sqnr_perchannel_db": 41.65,
+      "act_kurtosis": 37.141,
+      "weight_outlier_ratio": 11.07,
+      "composite_sensitivity": 0.285
+    },
+    {
+      "name": "vilt.encoder.layer.1.attention.output.dense",
+      "params": 589824,
+      "sqnr_pertensor_db": 29.145,
+      "sqnr_perchannel_db": 40.593,
+      "act_kurtosis": 7.93,
+      "weight_outlier_ratio": 15.356,
+      "composite_sensitivity": 0.2784
+    },
+    {
+      "name": "vilt.encoder.layer.0.attention.attention.key",
+      "params": 589824,
+      "sqnr_pertensor_db": 29.428,
+      "sqnr_perchannel_db": 40.426,
+      "act_kurtosis": 7.419,
+      "weight_outlier_ratio": 14.857,
+      "composite_sensitivity": 0.2373
+    },
+    {
+      "name": "vilt.encoder.layer.11.intermediate.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 29.094,
+      "sqnr_perchannel_db": 42.014,
+      "act_kurtosis": 4.332,
+      "weight_outlier_ratio": 15.438,
+      "composite_sensitivity": 0.1784
+    },
+    {
+      "name": "vilt.encoder.layer.4.intermediate.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 31.565,
+      "sqnr_perchannel_db": 41.945,
+      "act_kurtosis": 10.845,
+      "weight_outlier_ratio": 11.619,
+      "composite_sensitivity": 0.0893
+    },
+    {
+      "name": "vilt.encoder.layer.11.attention.attention.key",
+      "params": 589824,
+      "sqnr_pertensor_db": 28.141,
+      "sqnr_perchannel_db": 40.521,
+      "act_kurtosis": 0.842,
+      "weight_outlier_ratio": 17.235,
+      "composite_sensitivity": 0.0597
+    },
+    {
+      "name": "vilt.encoder.layer.9.attention.output.dense",
+      "params": 589824,
+      "sqnr_pertensor_db": 30.575,
+      "sqnr_perchannel_db": 42.255,
+      "act_kurtosis": 4.433,
+      "weight_outlier_ratio": 13.003,
+      "composite_sensitivity": 0.0308
+    },
+    {
+      "name": "vilt.encoder.layer.0.attention.attention.value",
+      "params": 589824,
+      "sqnr_pertensor_db": 32.205,
+      "sqnr_perchannel_db": 40.269,
+      "act_kurtosis": 7.419,
+      "weight_outlier_ratio": 10.794,
+      "composite_sensitivity": -0.045
+    },
+    {
+      "name": "vilt.encoder.layer.6.intermediate.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 31.77,
+      "sqnr_perchannel_db": 42.095,
+      "act_kurtosis": 2.896,
+      "weight_outlier_ratio": 11.345,
+      "composite_sensitivity": -0.158
+    },
+    {
+      "name": "vilt.encoder.layer.1.attention.attention.value",
+      "params": 589824,
+      "sqnr_pertensor_db": 32.565,
+      "sqnr_perchannel_db": 40.966,
+      "act_kurtosis": 4.334,
+      "weight_outlier_ratio": 10.364,
+      "composite_sensitivity": -0.1741
+    },
+    {
+      "name": "vilt.encoder.layer.10.attention.attention.query",
+      "params": 589824,
+      "sqnr_pertensor_db": 30.513,
+      "sqnr_perchannel_db": 40.574,
+      "act_kurtosis": 0.548,
+      "weight_outlier_ratio": 13.119,
+      "composite_sensitivity": -0.218
+    },
+    {
+      "name": "vilt.encoder.layer.10.attention.attention.key",
+      "params": 589824,
+      "sqnr_pertensor_db": 30.651,
+      "sqnr_perchannel_db": 41.531,
+      "act_kurtosis": 0.548,
+      "weight_outlier_ratio": 12.929,
+      "composite_sensitivity": -0.2316
+    },
+    {
+      "name": "vilt.encoder.layer.1.attention.attention.query",
+      "params": 589824,
+      "sqnr_pertensor_db": 33.238,
+      "sqnr_perchannel_db": 40.312,
+      "act_kurtosis": 4.334,
+      "weight_outlier_ratio": 9.593,
+      "composite_sensitivity": -0.2419
+    },
+    {
+      "name": "vilt.encoder.layer.1.attention.attention.key",
+      "params": 589824,
+      "sqnr_pertensor_db": 33.263,
+      "sqnr_perchannel_db": 40.181,
+      "act_kurtosis": 4.334,
+      "weight_outlier_ratio": 9.555,
+      "composite_sensitivity": -0.2449
+    },
+    {
+      "name": "vilt.encoder.layer.6.attention.output.dense",
+      "params": 589824,
+      "sqnr_pertensor_db": 33.779,
+      "sqnr_perchannel_db": 42.167,
+      "act_kurtosis": 3.538,
+      "weight_outlier_ratio": 9.009,
+      "composite_sensitivity": -0.3295
+    },
+    {
+      "name": "vilt.encoder.layer.11.attention.attention.query",
+      "params": 589824,
+      "sqnr_pertensor_db": 33.114,
+      "sqnr_perchannel_db": 41.522,
+      "act_kurtosis": 0.842,
+      "weight_outlier_ratio": 9.721,
+      "composite_sensitivity": -0.4463
+    },
+    {
+      "name": "vilt.encoder.layer.3.attention.attention.key",
+      "params": 589824,
+      "sqnr_pertensor_db": 33.589,
+      "sqnr_perchannel_db": 40.801,
+      "act_kurtosis": 1.247,
+      "weight_outlier_ratio": 9.208,
+      "composite_sensitivity": -0.4535
+    },
+    {
+      "name": "vilt.encoder.layer.9.attention.attention.key",
+      "params": 589824,
+      "sqnr_pertensor_db": 32.513,
+      "sqnr_perchannel_db": 41.746,
+      "act_kurtosis": 0.281,
+      "weight_outlier_ratio": 10.423,
+      "composite_sensitivity": -0.4594
+    },
+    {
+      "name": "vilt.encoder.layer.10.attention.output.dense",
+      "params": 589824,
+      "sqnr_pertensor_db": 34.426,
+      "sqnr_perchannel_db": 42.262,
+      "act_kurtosis": 2.021,
+      "weight_outlier_ratio": 8.356,
+      "composite_sensitivity": -0.4776
+    },
+    {
+      "name": "vilt.encoder.layer.5.intermediate.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 35.529,
+      "sqnr_perchannel_db": 42.021,
+      "act_kurtosis": 3.834,
+      "weight_outlier_ratio": 7.359,
+      "composite_sensitivity": -0.4922
+    },
+    {
+      "name": "vilt.encoder.layer.2.attention.attention.query",
+      "params": 589824,
+      "sqnr_pertensor_db": 34.627,
+      "sqnr_perchannel_db": 40.861,
+      "act_kurtosis": 2.054,
+      "weight_outlier_ratio": 8.178,
+      "composite_sensitivity": -0.495
+    },
+    {
+      "name": "vilt.encoder.layer.7.attention.attention.value",
+      "params": 589824,
+      "sqnr_pertensor_db": 33.78,
+      "sqnr_perchannel_db": 41.946,
+      "act_kurtosis": 0.951,
+      "weight_outlier_ratio": 9.005,
+      "composite_sensitivity": -0.5016
+    },
+    {
+      "name": "vilt.encoder.layer.3.attention.attention.value",
+      "params": 589824,
+      "sqnr_pertensor_db": 34.173,
+      "sqnr_perchannel_db": 41.842,
+      "act_kurtosis": 1.247,
+      "weight_outlier_ratio": 8.605,
+      "composite_sensitivity": -0.5124
+    },
+    {
+      "name": "vilt.encoder.layer.8.attention.output.dense",
+      "params": 589824,
+      "sqnr_pertensor_db": 36.098,
+      "sqnr_perchannel_db": 42.338,
+      "act_kurtosis": 4.767,
+      "weight_outlier_ratio": 6.895,
+      "composite_sensitivity": -0.5128
+    },
+    {
+      "name": "vilt.encoder.layer.10.intermediate.dense",
+      "params": 2359296,
+      "sqnr_pertensor_db": 33.316,
+      "sqnr_perchannel_db": 42.045,
+      "act_kurtosis": 0.353,
+      "weight_outlier_ratio": 9.499,
+      "composite_sensitivity": -0.5294
+    },
+    {
+      "name": "vilt.encoder.layer.5.attention.attention.query",
+      "params": 589824,
+      "sqnr_pertensor_db": 33.873,
+      "sqnr_perchannel_db": 41.724,
+      "act_kurtosis": 0.713,
+      "weight_outlier_ratio": 8.904,
+      "composite_sensitivity": -0.5376
+    },
+    {
+      "name": "vilt.encoder.layer.2.attention.attention.key",
+      "params": 589824,
+      "sqnr_pertensor_db": 35.118,
+      "sqnr_perchannel_db": 40.751,
+      "act_kurtosis": 2.054,
+      "weight_outlier_ratio": 7.716,
+      "composite_sensitivity": -0.5447
+    },
+    {
+      "name": "vilt.encoder.layer.2.attention.output.dense",
+      "params": 589824,
+      "sqnr_pertensor_db": 36.262,
+      "sqnr_perchannel_db": 41.686,
+      "act_kurtosis": 4.014,
+      "weight_outlier_ratio": 6.761,
+      "composite_sensitivity": -0.5579
+    },
+    {
+      "name": "vilt.encoder.layer.4.attention.attention.key",
+      "params": 589824,
+      "sqnr_pertensor_db": 34.772,
+      "sqnr_perchannel_db": 40.975,
+      "act_kurtosis": 0.984,
+      "weight_outlier_ratio": 8.034,
+      "composite_sensitivity": -0.5977
+    },
+    {
+      "name": "vilt.encoder.layer.9.attention.attention.query",
+      "params": 589824,
+      "sqnr_pertensor_db": 33.932,
+      "sqnr_perchannel_db": 41.48,
+      "act_kurtosis": 0.281,
+      "weight_outlier_ratio": 8.836,
+      "composite_sensitivity": -0.603
+    },
+    {
+      "name": "vilt.encoder.layer.8.attention.attention.query",
+      "params": 589824,
+      "sqnr_pertensor_db": 35.051,
+      "sqnr_perchannel_db": 41.9,
+      "act_kurtosis": 0.419,
+      "weight_outlier_ratio": 7.777,
+      "composite_sensitivity": -0.694
+    },
+    {
+      "name": "vilt.encoder.layer.3.attention.attention.query",
+      "params": 589824,
+      "sqnr_pertensor_db": 36.134,
+      "sqnr_perchannel_db": 41.598,
+      "act_kurtosis": 1.247,
+      "weight_outlier_ratio": 6.869,
+      "composite_sensitivity": -0.7082
+    },
+    {
+      "name": "vilt.encoder.layer.5.attention.attention.key",
+      "params": 589824,
+      "sqnr_pertensor_db": 35.658,
+      "sqnr_perchannel_db": 41.297,
+      "act_kurtosis": 0.713,
+      "weight_outlier_ratio": 7.249,
+      "composite_sensitivity": -0.7163
+    },
+    {
+      "name": "vilt.encoder.layer.4.attention.attention.query",
+      "params": 589824,
+      "sqnr_pertensor_db": 35.983,
+      "sqnr_perchannel_db": 41.663,
+      "act_kurtosis": 0.984,
+      "weight_outlier_ratio": 6.984,
+      "composite_sensitivity": -0.7188
+    },
+    {
+      "name": "vilt.encoder.layer.6.attention.attention.query",
+      "params": 589824,
+      "sqnr_pertensor_db": 35.85,
+      "sqnr_perchannel_db": 41.868,
+      "act_kurtosis": 0.776,
+      "weight_outlier_ratio": 7.094,
+      "composite_sensitivity": -0.728
+    },
+    {
+      "name": "vilt.encoder.layer.7.attention.attention.key",
+      "params": 589824,
+      "sqnr_pertensor_db": 36.086,
+      "sqnr_perchannel_db": 41.798,
+      "act_kurtosis": 0.951,
+      "weight_outlier_ratio": 6.907,
+      "composite_sensitivity": -0.7322
+    },
+    {
+      "name": "vilt.encoder.layer.3.attention.output.dense",
+      "params": 589824,
+      "sqnr_pertensor_db": 37.046,
+      "sqnr_perchannel_db": 42.039,
+      "act_kurtosis": 2.071,
+      "weight_outlier_ratio": 6.178,
+      "composite_sensitivity": -0.7354
+    },
+    {
+      "name": "vilt.encoder.layer.2.attention.attention.value",
+      "params": 589824,
+      "sqnr_pertensor_db": 37.074,
+      "sqnr_perchannel_db": 41.811,
+      "act_kurtosis": 2.054,
+      "weight_outlier_ratio": 6.16,
+      "composite_sensitivity": -0.7392
+    },
+    {
+      "name": "vilt.encoder.layer.7.attention.output.dense",
+      "params": 589824,
+      "sqnr_pertensor_db": 37.68,
+      "sqnr_perchannel_db": 42.245,
+      "act_kurtosis": 2.851,
+      "weight_outlier_ratio": 5.74,
+      "composite_sensitivity": -0.7521
+    },
+    {
+      "name": "vilt.encoder.layer.8.attention.attention.key",
+      "params": 589824,
+      "sqnr_pertensor_db": 35.839,
+      "sqnr_perchannel_db": 41.889,
+      "act_kurtosis": 0.419,
+      "weight_outlier_ratio": 7.109,
+      "composite_sensitivity": -0.7723
+    },
+    {
+      "name": "vilt.encoder.layer.6.attention.attention.key",
+      "params": 589824,
+      "sqnr_pertensor_db": 36.377,
+      "sqnr_perchannel_db": 41.709,
+      "act_kurtosis": 0.776,
+      "weight_outlier_ratio": 6.672,
+      "composite_sensitivity": -0.7806
+    },
+    {
+      "name": "vilt.encoder.layer.7.attention.attention.query",
+      "params": 589824,
+      "sqnr_pertensor_db": 36.704,
+      "sqnr_perchannel_db": 41.921,
+      "act_kurtosis": 0.951,
+      "weight_outlier_ratio": 6.433,
+      "composite_sensitivity": -0.7935
+    },
+    {
+      "name": "vilt.encoder.layer.10.attention.attention.value",
+      "params": 589824,
+      "sqnr_pertensor_db": 36.419,
+      "sqnr_perchannel_db": 42.198,
+      "act_kurtosis": 0.548,
+      "weight_outlier_ratio": 6.64,
+      "composite_sensitivity": -0.8128
+    },
+    {
+      "name": "vilt.encoder.layer.5.attention.output.dense",
+      "params": 589824,
+      "sqnr_pertensor_db": 38.212,
+      "sqnr_perchannel_db": 42.139,
+      "act_kurtosis": 2.165,
+      "weight_outlier_ratio": 5.405,
+      "composite_sensitivity": -0.8439
+    },
+    {
+      "name": "vilt.encoder.layer.4.attention.output.dense",
+      "params": 589824,
+      "sqnr_pertensor_db": 38.837,
+      "sqnr_perchannel_db": 42.131,
+      "act_kurtosis": 1.893,
+      "weight_outlier_ratio": 5.03,
+      "composite_sensitivity": -0.9236
+    },
+    {
+      "name": "vilt.encoder.layer.6.attention.attention.value",
+      "params": 589824,
+      "sqnr_pertensor_db": 38.304,
+      "sqnr_perchannel_db": 42.202,
+      "act_kurtosis": 0.776,
+      "weight_outlier_ratio": 5.345,
+      "composite_sensitivity": -0.9709
+    },
+    {
+      "name": "vilt.encoder.layer.5.attention.attention.value",
+      "params": 589824,
+      "sqnr_pertensor_db": 38.326,
+      "sqnr_perchannel_db": 42.113,
+      "act_kurtosis": 0.713,
+      "weight_outlier_ratio": 5.34,
+      "composite_sensitivity": -0.9798
+    },
+    {
+      "name": "vilt.encoder.layer.11.attention.attention.value",
+      "params": 589824,
+      "sqnr_pertensor_db": 38.717,
+      "sqnr_perchannel_db": 42.232,
+      "act_kurtosis": 0.842,
+      "weight_outlier_ratio": 5.098,
+      "composite_sensitivity": -1.0038
+    },
+    {
+      "name": "vilt.encoder.layer.4.attention.attention.value",
+      "params": 589824,
+      "sqnr_pertensor_db": 38.981,
+      "sqnr_perchannel_db": 42.073,
+      "act_kurtosis": 0.984,
+      "weight_outlier_ratio": 4.946,
+      "composite_sensitivity": -1.0145
+    },
+    {
+      "name": "classifier.0",
+      "params": 1179648,
+      "sqnr_pertensor_db": 37.627,
+      "sqnr_perchannel_db": 42.037,
+      "act_kurtosis": -0.636,
+      "weight_outlier_ratio": 5.782,
+      "composite_sensitivity": -1.021
+    },
+    {
+      "name": "vilt.encoder.layer.9.attention.attention.value",
+      "params": 589824,
+      "sqnr_pertensor_db": 38.399,
+      "sqnr_perchannel_db": 42.249,
+      "act_kurtosis": 0.281,
+      "weight_outlier_ratio": 5.294,
+      "composite_sensitivity": -1.0463
+    },
+    {
+      "name": "vilt.encoder.layer.8.attention.attention.value",
+      "params": 589824,
+      "sqnr_pertensor_db": 39.518,
+      "sqnr_perchannel_db": 42.188,
+      "act_kurtosis": 0.419,
+      "weight_outlier_ratio": 4.654,
+      "composite_sensitivity": -1.1348
+    }
+  ],
+  "methods": {
+    "fp32": {
+      "overall_accuracy": 0.6889,
+      "slice_accuracy": {
+        "yes/no": 0.9286,
+        "number": 0.6207,
+        "other": 0.5455
+      },
+      "ece": 0.0764,
+      "latency_p50_ms": 43.96,
+      "latency_p95_ms": 47.72,
+      "n_eval": 180,
+      "effective_size_mb": 448.56,
+      "fp32_size_mb": 448.56,
+      "compression_ratio": 1.0,
+      "n_fp16_layers": 0,
+      "n_int8_layers": 0,
+      "n_int4_layers": 0,
+      "verdict": {
+        "overall_drop": 0.0,
+        "slice_drops": {
+          "yes/no": 0.0,
+          "number": 0.0,
+          "other": 0.0
+        },
+        "worst_slice_drop": 0.0,
+        "gates": {
+          "overall_drop": {
+            "value": 0.0,
+            "limit": "<= 0.015",
+            "pass": true
+          },
+          "worst_slice_drop": {
+            "value": 0.0,
+            "limit": "<= 0.030",
+            "pass": true
+          },
+          "compression_ratio": {
+            "value": 1.0,
+            "limit": ">= 2.8x",
+            "pass": false
+          }
+        },
+        "all_pass": false
+      }
+    },
+    "fp16": {
+      "overall_accuracy": 0.6889,
+      "slice_accuracy": {
+        "yes/no": 0.9286,
+        "number": 0.6207,
+        "other": 0.5455
+      },
+      "ece": 0.0765,
+      "latency_p50_ms": 43.75,
+      "latency_p95_ms": 46.47,
+      "n_eval": 180,
+      "effective_size_mb": 224.28,
+      "fp32_size_mb": 448.56,
+      "compression_ratio": 2.0,
+      "n_fp16_layers": 75,
+      "n_int8_layers": 0,
+      "n_int4_layers": 0,
+      "verdict": {
+        "overall_drop": 0.0,
+        "slice_drops": {
+          "yes/no": 0.0,
+          "number": 0.0,
+          "other": 0.0
+        },
+        "worst_slice_drop": 0.0,
+        "gates": {
+          "overall_drop": {
+            "value": 0.0,
+            "limit": "<= 0.015",
+            "pass": true
+          },
+          "worst_slice_drop": {
+            "value": 0.0,
+            "limit": "<= 0.030",
+            "pass": true
+          },
+          "compression_ratio": {
+            "value": 2.0,
+            "limit": ">= 2.8x",
+            "pass": false
+          }
+        },
+        "all_pass": false
+      }
+    },
+    "int8_pertensor_naive": {
+      "overall_accuracy": 0.6944,
+      "slice_accuracy": {
+        "yes/no": 0.9464,
+        "number": 0.6034,
+        "other": 0.5606
+      },
+      "ece": 0.0739,
+      "latency_p50_ms": 43.75,
+      "latency_p95_ms": 46.94,
+      "n_eval": 180,
+      "effective_size_mb": 137.01,
+      "fp32_size_mb": 448.56,
+      "compression_ratio": 3.27,
+      "n_fp16_layers": 0,
+      "n_int8_layers": 75,
+      "n_int4_layers": 0,
+      "verdict": {
+        "overall_drop": -0.0055,
+        "slice_drops": {
+          "yes/no": -0.0178,
+          "number": 0.0173,
+          "other": -0.0151
+        },
+        "worst_slice_drop": 0.0173,
+        "gates": {
+          "overall_drop": {
+            "value": -0.0055,
+            "limit": "<= 0.015",
+            "pass": true
+          },
+          "worst_slice_drop": {
+            "value": 0.0173,
+            "limit": "<= 0.030",
+            "pass": true
+          },
+          "compression_ratio": {
+            "value": 3.27,
+            "limit": ">= 2.8x",
+            "pass": true
+          }
+        },
+        "all_pass": true
+      }
+    },
+    "int8_perchannel_weight": {
+      "overall_accuracy": 0.6944,
+      "slice_accuracy": {
+        "yes/no": 0.9286,
+        "number": 0.6379,
+        "other": 0.5455
+      },
+      "ece": 0.0722,
+      "latency_p50_ms": 44.24,
+      "latency_p95_ms": 49.26,
+      "n_eval": 180,
+      "effective_size_mb": 137.18,
+      "fp32_size_mb": 448.56,
+      "compression_ratio": 3.27,
+      "n_fp16_layers": 0,
+      "n_int8_layers": 75,
+      "n_int4_layers": 0,
+      "verdict": {
+        "overall_drop": -0.0055,
+        "slice_drops": {
+          "yes/no": 0.0,
+          "number": -0.0172,
+          "other": 0.0
+        },
+        "worst_slice_drop": 0.0,
+        "gates": {
+          "overall_drop": {
+            "value": -0.0055,
+            "limit": "<= 0.015",
+            "pass": true
+          },
+          "worst_slice_drop": {
+            "value": 0.0,
+            "limit": "<= 0.030",
+            "pass": true
+          },
+          "compression_ratio": {
+            "value": 3.27,
+            "limit": ">= 2.8x",
+            "pass": true
+          }
+        },
+        "all_pass": true
+      }
+    },
+    "mixed_precision_sensitivity": {
+      "overall_accuracy": 0.6944,
+      "slice_accuracy": {
+        "yes/no": 0.9286,
+        "number": 0.6379,
+        "other": 0.5455
+      },
+      "ece": 0.0777,
+      "latency_p50_ms": 44.46,
+      "latency_p95_ms": 47.9,
+      "n_eval": 180,
+      "effective_size_mb": 160.22,
+      "fp32_size_mb": 448.56,
+      "compression_ratio": 2.8,
+      "n_fp16_layers": 11,
+      "n_int8_layers": 64,
+      "n_int4_layers": 0,
+      "verdict": {
+        "overall_drop": -0.0055,
+        "slice_drops": {
+          "yes/no": 0.0,
+          "number": -0.0172,
+          "other": 0.0
+        },
+        "worst_slice_drop": 0.0,
+        "gates": {
+          "overall_drop": {
+            "value": -0.0055,
+            "limit": "<= 0.015",
+            "pass": true
+          },
+          "worst_slice_drop": {
+            "value": 0.0,
+            "limit": "<= 0.030",
+            "pass": true
+          },
+          "compression_ratio": {
+            "value": 2.8,
+            "limit": ">= 2.8x",
+            "pass": true
+          }
+        },
+        "all_pass": true
+      }
+    },
+    "int4_pertensor_naive": {
+      "overall_accuracy": 0.1222,
+      "slice_accuracy": {
+        "yes/no": 0.3214,
+        "number": 0.069,
+        "other": 0.0
+      },
+      "ece": 0.0454,
+      "latency_p50_ms": 43.83,
+      "latency_p95_ms": 47.22,
+      "n_eval": 180,
+      "effective_size_mb": 93.38,
+      "fp32_size_mb": 448.56,
+      "compression_ratio": 4.8,
+      "n_fp16_layers": 0,
+      "n_int8_layers": 0,
+      "n_int4_layers": 75,
+      "verdict": {
+        "overall_drop": 0.5667,
+        "slice_drops": {
+          "yes/no": 0.6072,
+          "number": 0.5517,
+          "other": 0.5455
+        },
+        "worst_slice_drop": 0.6072,
+        "gates": {
+          "overall_drop": {
+            "value": 0.5667,
+            "limit": "<= 0.015",
+            "pass": false
+          },
+          "worst_slice_drop": {
+            "value": 0.6072,
+            "limit": "<= 0.030",
+            "pass": false
+          },
+          "compression_ratio": {
+            "value": 4.8,
+            "limit": ">= 2.8x",
+            "pass": true
+          }
+        },
+        "all_pass": false
+      }
+    },
+    "int4_mixed_sensitivity": {
+      "overall_accuracy": 0.6444,
+      "slice_accuracy": {
+        "yes/no": 0.9286,
+        "number": 0.4655,
+        "other": 0.5606
+      },
+      "ece": 0.0745,
+      "latency_p50_ms": 44.46,
+      "latency_p95_ms": 48.77,
+      "n_eval": 180,
+      "effective_size_mb": 128.11,
+      "fp32_size_mb": 448.56,
+      "compression_ratio": 3.5,
+      "n_fp16_layers": 11,
+      "n_int8_layers": 0,
+      "n_int4_layers": 64,
+      "verdict": {
+        "overall_drop": 0.0445,
+        "slice_drops": {
+          "yes/no": 0.0,
+          "number": 0.1552,
+          "other": -0.0151
+        },
+        "worst_slice_drop": 0.1552,
+        "gates": {
+          "overall_drop": {
+            "value": 0.0445,
+            "limit": "<= 0.015",
+            "pass": false
+          },
+          "worst_slice_drop": {
+            "value": 0.1552,
+            "limit": "<= 0.030",
+            "pass": false
+          },
+          "compression_ratio": {
+            "value": 3.5,
+            "limit": ">= 2.8x",
+            "pass": true
+          }
+        },
+        "all_pass": false
+      }
+    }
+  }
+}

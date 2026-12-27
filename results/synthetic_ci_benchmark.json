@@ -1,0 +1,493 @@
+{
+  "model": "CrossModalVLM (offline synthetic)",
+  "dataset": "synthetic-shapes-vqa",
+  "n_calibration": 24,
+  "n_eval": 120,
+  "keep_fp16_frac": 0.15,
+  "protected_layers": [
+    "blocks.2.fc2",
+    "blocks.1.fc2",
+    "blocks.0.fc2"
+  ],
+  "layer_profiles": [
+    {
+      "name": "blocks.2.fc2",
+      "params": 32768,
+      "sqnr_pertensor_db": 43.607,
+      "sqnr_perchannel_db": 46.033,
+      "act_kurtosis": 4.466,
+      "weight_outlier_ratio": 2.912,
+      "composite_sensitivity": 1.9358
+    },
+    {
+      "name": "blocks.1.fc2",
+      "params": 32768,
+      "sqnr_pertensor_db": 43.904,
+      "sqnr_perchannel_db": 45.98,
+      "act_kurtosis": 4.709,
+      "weight_outlier_ratio": 2.796,
+      "composite_sensitivity": 1.5884
+    },
+    {
+      "name": "blocks.0.fc2",
+      "params": 32768,
+      "sqnr_pertensor_db": 44.113,
+      "sqnr_perchannel_db": 45.938,
+      "act_kurtosis": 4.647,
+      "weight_outlier_ratio": 2.737,
+      "composite_sensitivity": 1.3531
+    },
+    {
+      "name": "blocks.3.fc2",
+      "params": 32768,
+      "sqnr_pertensor_db": 44.154,
+      "sqnr_perchannel_db": 45.958,
+      "act_kurtosis": 4.088,
+      "weight_outlier_ratio": 2.726,
+      "composite_sensitivity": 1.2574
+    },
+    {
+      "name": "head_proj",
+      "params": 32768,
+      "sqnr_pertensor_db": 44.212,
+      "sqnr_perchannel_db": 46.056,
+      "act_kurtosis": 0.365,
+      "weight_outlier_ratio": 2.714,
+      "composite_sensitivity": 0.5525
+    },
+    {
+      "name": "classifier",
+      "params": 1408,
+      "sqnr_pertensor_db": 44.895,
+      "sqnr_perchannel_db": 46.273,
+      "act_kurtosis": 2.261,
+      "weight_outlier_ratio": 2.532,
+      "composite_sensitivity": 0.2356
+    },
+    {
+      "name": "blocks.0.fc1",
+      "params": 32768,
+      "sqnr_pertensor_db": 44.708,
+      "sqnr_perchannel_db": 46.792,
+      "act_kurtosis": 0.185,
+      "weight_outlier_ratio": 2.561,
+      "composite_sensitivity": -0.0873
+    },
+    {
+      "name": "blocks.0.qkv",
+      "params": 49152,
+      "sqnr_pertensor_db": 45.268,
+      "sqnr_perchannel_db": 46.761,
+      "act_kurtosis": 2.889,
+      "weight_outlier_ratio": 2.399,
+      "composite_sensitivity": -0.1444
+    },
+    {
+      "name": "blocks.2.qkv",
+      "params": 49152,
+      "sqnr_pertensor_db": 44.798,
+      "sqnr_perchannel_db": 46.714,
+      "act_kurtosis": -0.23,
+      "weight_outlier_ratio": 2.536,
+      "composite_sensitivity": -0.2718
+    },
+    {
+      "name": "blocks.2.fc1",
+      "params": 32768,
+      "sqnr_pertensor_db": 44.972,
+      "sqnr_perchannel_db": 46.892,
+      "act_kurtosis": -0.128,
+      "weight_outlier_ratio": 2.49,
+      "composite_sensitivity": -0.4632
+    },
+    {
+      "name": "blocks.1.fc1",
+      "params": 32768,
+      "sqnr_pertensor_db": 44.967,
+      "sqnr_perchannel_db": 46.789,
+      "act_kurtosis": -0.191,
+      "weight_outlier_ratio": 2.488,
+      "composite_sensitivity": -0.4633
+    },
+    {
+      "name": "blocks.3.qkv",
+      "params": 49152,
+      "sqnr_pertensor_db": 45.017,
+      "sqnr_perchannel_db": 46.801,
+      "act_kurtosis": -0.093,
+      "weight_outlier_ratio": 2.476,
+      "composite_sensitivity": -0.5155
+    },
+    {
+      "name": "blocks.0.proj",
+      "params": 16384,
+      "sqnr_pertensor_db": 45.445,
+      "sqnr_perchannel_db": 46.839,
+      "act_kurtosis": 1.417,
+      "weight_outlier_ratio": 2.343,
+      "composite_sensitivity": -0.5895
+    },
+    {
+      "name": "blocks.1.proj",
+      "params": 16384,
+      "sqnr_pertensor_db": 45.217,
+      "sqnr_perchannel_db": 46.83,
+      "act_kurtosis": 0.154,
+      "weight_outlier_ratio": 2.408,
+      "composite_sensitivity": -0.6913
+    },
+    {
+      "name": "blocks.1.qkv",
+      "params": 49152,
+      "sqnr_pertensor_db": 45.189,
+      "sqnr_perchannel_db": 46.669,
+      "act_kurtosis": -0.226,
+      "weight_outlier_ratio": 2.416,
+      "composite_sensitivity": -0.7287
+    },
+    {
+      "name": "blocks.3.fc1",
+      "params": 32768,
+      "sqnr_pertensor_db": 45.251,
+      "sqnr_perchannel_db": 46.865,
+      "act_kurtosis": 0.052,
+      "weight_outlier_ratio": 2.394,
+      "composite_sensitivity": -0.7826
+    },
+    {
+      "name": "blocks.3.proj",
+      "params": 16384,
+      "sqnr_pertensor_db": 45.39,
+      "sqnr_perchannel_db": 46.99,
+      "act_kurtosis": -0.002,
+      "weight_outlier_ratio": 2.372,
+      "composite_sensitivity": -0.9392
+    },
+    {
+      "name": "blocks.2.proj",
+      "params": 16384,
+      "sqnr_pertensor_db": 45.663,
+      "sqnr_perchannel_db": 46.839,
+      "act_kurtosis": -0.293,
+      "weight_outlier_ratio": 2.3,
+      "composite_sensitivity": -1.2458
+    }
+  ],
+  "methods": {
+    "fp32": {
+      "overall_accuracy": 0.525,
+      "slice_accuracy": {
+        "yes/no": 0.725,
+        "number": 0.6,
+        "other": 0.25
+      },
+      "ece": 0.0522,
+      "latency_p50_ms": 0.14,
+      "latency_p95_ms": 0.19,
+      "n_eval": 120,
+      "effective_size_mb": 2.26,
+      "fp32_size_mb": 2.26,
+      "compression_ratio": 1.0,
+      "n_fp16_layers": 0,
+      "n_int8_layers": 0,
+      "n_int4_layers": 0,
+      "verdict": {
+        "overall_drop": 0.0,
+        "slice_drops": {
+          "yes/no": 0.0,
+          "number": 0.0,
+          "other": 0.0
+        },
+        "worst_slice_drop": 0.0,
+        "gates": {
+          "overall_drop": {
+            "value": 0.0,
+            "limit": "<= 0.015",
+            "pass": true
+          },
+          "worst_slice_drop": {
+            "value": 0.0,
+            "limit": "<= 0.030",
+            "pass": true
+          },
+          "compression_ratio": {
+            "value": 1.0,
+            "limit": ">= 2.8x",
+            "pass": false
+          }
+        },
+        "all_pass": false
+      }
+    },
+    "fp16": {
+      "overall_accuracy": 0.525,
+      "slice_accuracy": {
+        "yes/no": 0.725,
+        "number": 0.6,
+        "other": 0.25
+      },
+      "ece": 0.0522,
+      "latency_p50_ms": 0.14,
+      "latency_p95_ms": 0.19,
+      "n_eval": 120,
+      "effective_size_mb": 1.13,
+      "fp32_size_mb": 2.26,
+      "compression_ratio": 2.0,
+      "n_fp16_layers": 18,
+      "n_int8_layers": 0,
+      "n_int4_layers": 0,
+      "verdict": {
+        "overall_drop": 0.0,
+        "slice_drops": {
+          "yes/no": 0.0,
+          "number": 0.0,
+          "other": 0.0
+        },
+        "worst_slice_drop": 0.0,
+        "gates": {
+          "overall_drop": {
+            "value": 0.0,
+            "limit": "<= 0.015",
+            "pass": true
+          },
+          "worst_slice_drop": {
+            "value": 0.0,
+            "limit": "<= 0.030",
+            "pass": true
+          },
+          "compression_ratio": {
+            "value": 2.0,
+            "limit": ">= 2.8x",
+            "pass": false
+          }
+        },
+        "all_pass": false
+      }
+    },
+    "int8_pertensor_naive": {
+      "overall_accuracy": 0.525,
+      "slice_accuracy": {
+        "yes/no": 0.725,
+        "number": 0.6,
+        "other": 0.25
+      },
+      "ece": 0.0509,
+      "latency_p50_ms": 0.14,
+      "latency_p95_ms": 0.21,
+      "n_eval": 120,
+      "effective_size_mb": 0.6,
+      "fp32_size_mb": 2.26,
+      "compression_ratio": 3.78,
+      "n_fp16_layers": 0,
+      "n_int8_layers": 18,
+      "n_int4_layers": 0,
+      "verdict": {
+        "overall_drop": 0.0,
+        "slice_drops": {
+          "yes/no": 0.0,
+          "number": 0.0,
+          "other": 0.0
+        },
+        "worst_slice_drop": 0.0,
+        "gates": {
+          "overall_drop": {
+            "value": 0.0,
+            "limit": "<= 0.015",
+            "pass": true
+          },
+          "worst_slice_drop": {
+            "value": 0.0,
+            "limit": "<= 0.030",
+            "pass": true
+          },
+          "compression_ratio": {
+            "value": 3.78,
+            "limit": ">= 2.8x",
+            "pass": true
+          }
+        },
+        "all_pass": true
+      }
+    },
+    "int8_perchannel_weight": {
+      "overall_accuracy": 0.525,
+      "slice_accuracy": {
+        "yes/no": 0.725,
+        "number": 0.6,
+        "other": 0.25
+      },
+      "ece": 0.0518,
+      "latency_p50_ms": 0.14,
+      "latency_p95_ms": 0.18,
+      "n_eval": 120,
+      "effective_size_mb": 0.61,
+      "fp32_size_mb": 2.26,
+      "compression_ratio": 3.74,
+      "n_fp16_layers": 0,
+      "n_int8_layers": 18,
+      "n_int4_layers": 0,
+      "verdict": {
+        "overall_drop": 0.0,
+        "slice_drops": {
+          "yes/no": 0.0,
+          "number": 0.0,
+          "other": 0.0
+        },
+        "worst_slice_drop": 0.0,
+        "gates": {
+          "overall_drop": {
+            "value": 0.0,
+            "limit": "<= 0.015",
+            "pass": true
+          },
+          "worst_slice_drop": {
+            "value": 0.0,
+            "limit": "<= 0.030",
+            "pass": true
+          },
+          "compression_ratio": {
+            "value": 3.74,
+            "limit": ">= 2.8x",
+            "pass": true
+          }
+        },
+        "all_pass": true
+      }
+    },
+    "mixed_precision_sensitivity": {
+      "overall_accuracy": 0.525,
+      "slice_accuracy": {
+        "yes/no": 0.725,
+        "number": 0.6,
+        "other": 0.25
+      },
+      "ece": 0.0518,
+      "latency_p50_ms": 0.14,
+      "latency_p95_ms": 0.18,
+      "n_eval": 120,
+      "effective_size_mb": 0.7,
+      "fp32_size_mb": 2.26,
+      "compression_ratio": 3.24,
+      "n_fp16_layers": 3,
+      "n_int8_layers": 15,
+      "n_int4_layers": 0,
+      "verdict": {
+        "overall_drop": 0.0,
+        "slice_drops": {
+          "yes/no": 0.0,
+          "number": 0.0,
+          "other": 0.0
+        },
+        "worst_slice_drop": 0.0,
+        "gates": {
+          "overall_drop": {
+            "value": 0.0,
+            "limit": "<= 0.015",
+            "pass": true
+          },
+          "worst_slice_drop": {
+            "value": 0.0,
+            "limit": "<= 0.030",
+            "pass": true
+          },
+          "compression_ratio": {
+            "value": 3.24,
+            "limit": ">= 2.8x",
+            "pass": true
+          }
+        },
+        "all_pass": true
+      }
+    },
+    "int4_pertensor_naive": {
+      "overall_accuracy": 0.525,
+      "slice_accuracy": {
+        "yes/no": 0.725,
+        "number": 0.6,
+        "other": 0.25
+      },
+      "ece": 0.0432,
+      "latency_p50_ms": 0.13,
+      "latency_p95_ms": 0.17,
+      "n_eval": 120,
+      "effective_size_mb": 0.33,
+      "fp32_size_mb": 2.26,
+      "compression_ratio": 6.81,
+      "n_fp16_layers": 0,
+      "n_int8_layers": 0,
+      "n_int4_layers": 18,
+      "verdict": {
+        "overall_drop": 0.0,
+        "slice_drops": {
+          "yes/no": 0.0,
+          "number": 0.0,
+          "other": 0.0
+        },
+        "worst_slice_drop": 0.0,
+        "gates": {
+          "overall_drop": {
+            "value": 0.0,
+            "limit": "<= 0.015",
+            "pass": true
+          },
+          "worst_slice_drop": {
+            "value": 0.0,
+            "limit": "<= 0.030",
+            "pass": true
+          },
+          "compression_ratio": {
+            "value": 6.81,
+            "limit": ">= 2.8x",
+            "pass": true
+          }
+        },
+        "all_pass": true
+      }
+    },
+    "int4_mixed_sensitivity": {
+      "overall_accuracy": 0.525,
+      "slice_accuracy": {
+        "yes/no": 0.725,
+        "number": 0.6,
+        "other": 0.25
+      },
+      "ece": 0.0485,
+      "latency_p50_ms": 0.13,
+      "latency_p95_ms": 0.17,
+      "n_eval": 120,
+      "effective_size_mb": 0.48,
+      "fp32_size_mb": 2.26,
+      "compression_ratio": 4.72,
+      "n_fp16_layers": 3,
+      "n_int8_layers": 0,
+      "n_int4_layers": 15,
+      "verdict": {
+        "overall_drop": 0.0,
+        "slice_drops": {
+          "yes/no": 0.0,
+          "number": 0.0,
+          "other": 0.0
+        },
+        "worst_slice_drop": 0.0,
+        "gates": {
+          "overall_drop": {
+            "value": 0.0,
+            "limit": "<= 0.015",
+            "pass": true
+          },
+          "worst_slice_drop": {
+            "value": 0.0,
+            "limit": "<= 0.030",
+            "pass": true
+          },
+          "compression_ratio": {
+            "value": 4.72,
+            "limit": ">= 2.8x",
+            "pass": true
+          }
+        },
+        "all_pass": true
+      }
+    }
+  }
+}

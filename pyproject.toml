@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vlm-quant-lab"
+version = "0.1.0"
+description = "Clean-room post-training quantization, activation-sensitivity profiling, and mixed-precision benchmarking for multimodal Vision-Language (VQA) models."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "Asadullah Qamar Bhatti" }]
+keywords = ["quantization", "vqa", "vision-language", "mixed-precision", "pytorch", "benchmark"]
+dependencies = [
+    "torch>=2.1",
+    "numpy>=1.26",
+    "pillow>=10.0",
+    "matplotlib>=3.8",
+    "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+hf = ["transformers>=4.40", "datasets>=2.18"]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.scripts]
+vlm-quant-bench = "vlm_quant_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
